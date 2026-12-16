@@ -10,6 +10,15 @@
   open.textContent = "관심있는 놀이동산 신청하기";
   menu.append(open);
 
+  // 방문 예정일(2026-12-23)이 지나면 지난 정보임을 알린다.
+  if (Date.now() > Date.parse("2026-12-24T00:00:00+09:00")) {
+    const notice = document.createElement("p");
+    notice.className = "expired";
+    notice.style.cssText = "margin:0;padding:8px 16px;background:#fff3cd;color:#5c4400;text-align:center";
+    notice.textContent = "2026년 12월 22~23일 방문을 준비하며 쓴 글입니다. 운영시간과 할인은 지금과 다를 수 있습니다.";
+    document.querySelector(".top").after(notice);
+  }
+
   open.addEventListener("click", () => {
     const w = 720, h = Math.min(700, screen.availHeight - 80);
     const left = Math.max(0, Math.round(screenX + (outerWidth - w) / 2));

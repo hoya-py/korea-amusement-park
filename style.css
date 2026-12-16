@@ -24,3 +24,18 @@ details{background:#f6f4ff;border-radius:12px;padding:10px 18px}summary{font-wei
 .pager{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px}
 footer{background:#14123a;color:#cfccec;text-align:center;font-size:13px;padding:24px 16px}
 .apply-btn{font:inherit;font-size:15px;font-weight:bold;margin-left:18px;background:#ffd166;color:#14123a;border:0;border-radius:99px;padding:5px 16px;cursor:pointer}
+.banner{position:relative;display:flex;align-items:flex-end;min-height:min(78vh,640px);overflow:hidden;background:#14123a;color:#fff}
+.slides,.slides figure{position:absolute;inset:0;margin:0}
+.slides img{width:100%;height:100%;object-fit:cover}
+.slides figure{opacity:0;animation:slide 18s infinite}.slides img{animation:zoom 18s infinite}.slides figure:nth-child(2),.slides figure:nth-child(2) img{animation-delay:6s}.slides figure:nth-child(3),.slides figure:nth-child(3) img{animation-delay:12s}
+.slides figure::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#14123af2 0,#14123a99 38%,#14123a1a 75%)}
+.slides figcaption{position:absolute;right:12px;bottom:6px;z-index:1;font-size:11px;color:#fffc;text-align:right}.slides figcaption a{color:#fff}
+.banner-text{position:relative;width:100%;padding:40px max(20px,calc((100% - 1080px)/2)) 44px;pointer-events:none;text-shadow:0 2px 12px #0009}
+.banner-text a{pointer-events:auto}.banner h1{font-size:clamp(2.4rem,8vw,4.6rem);line-height:1.15;letter-spacing:-.02em;margin:.1em 0 .25em}.lead{font-size:clamp(1rem,2.4vw,1.25rem);margin-top:0}
+@keyframes slide{0%{opacity:0}6%,33%{opacity:1}40%,100%{opacity:0}}
+@keyframes zoom{0%{transform:scale(1)}40%,100%{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.slides figure,.slides img{animation:none}.slides figure:first-child{opacity:1}}
+@media(max-width:600px){.top{padding:8px 14px}.top a{margin-left:12px}.top .logo{margin:0;width:100%}.top span{display:flex;align-items:center;width:100%}.top span a:first-child{margin-left:0}.apply-btn{margin-left:auto;font-size:13px;padding:4px 12px}
+.banner{min-height:62vh}.banner-text{padding-bottom:34px}.banner-text .btn{margin-bottom:6px}.slides figcaption{left:12px;font-size:10px}
+.status{grid-template-columns:1fr 1fr}}
+#compare table{font-size:clamp(12px,3.2vw,14.5px)}#compare th,#compare td{padding:6px 5px}
