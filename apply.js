@@ -7,7 +7,7 @@
   const open = document.createElement("button");
   open.type = "button";
   open.className = "apply-btn";
-  open.textContent = "관심있는 놀이동산 신청하기";
+  open.textContent = "이런 것도 알려주세요!";
   menu.append(open);
 
   // 방문 예정일(2026-12-23)이 지나면 지난 정보임을 알린다.

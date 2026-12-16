@@ -1,0 +1,22 @@
+/* 신청 버튼: 풍선 색의 말랑한 알약 모양 */
+.top .apply-btn{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#ff6b8b,#ff8e53);color:#fff;border:2px solid #fff;border-radius:99px;padding:6px 18px;font-weight:bold;text-shadow:0 1px 2px #0004;box-shadow:0 4px 0 #c93f66,0 0 18px #ff6b8b80;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.top .apply-btn::before{content:"🎈";display:inline-block;text-shadow:none;animation:balloon 2.2s ease-in-out infinite}
+.top .apply-btn:hover{transform:translateY(-2px) rotate(-1.5deg);box-shadow:0 6px 0 #c93f66,0 0 26px #ff6b8bb3}
+.top .apply-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #c93f66}
+@keyframes balloon{0%,100%{transform:translateY(1px) rotate(-8deg)}50%{transform:translateY(-3px) rotate(8deg)}}
+
+/* 본문 링크: 형광펜 밑줄 */
+main a:not(.btn):not(:has(img)){color:#4b35b5;font-weight:bold;text-decoration:none;background:linear-gradient(transparent 62%,#ffe08a 62%);border-radius:3px;transition:background-color .2s,color .2s}
+main a:not(.btn):not(:has(img)):hover{color:#14123a;background-color:#ffe08a}
+/* 출처 링크: 작은 꼬리표 */
+main .src a:not(.btn){display:inline-block;background:#f0edff;color:#4b35b5;font-weight:normal;border-radius:99px;padding:0 9px;margin-left:4px;line-height:1.7}
+main .src a:not(.btn)::after{content:" ↗";font-size:.85em}
+main .src a:not(.btn):hover{background:#4b35b5;color:#fff}
+/* 글 카드 제목과 이전·다음 글 */
+main .card h3 a:not(.btn){color:inherit;background:none}
+main .card h3 a:not(.btn):hover{color:#d9366b;background:linear-gradient(transparent 62%,#ffd9e4 62%)}
+.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #14123a2e}
+.btn{transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0004}
+
+@media(max-width:600px){.top .apply-btn{font-size:13px;padding:4px 12px}}
+@media(prefers-reduced-motion:reduce){.top .apply-btn::before{animation:none}.top .apply-btn,.card,.btn{transition:none}}
