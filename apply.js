@@ -22,8 +22,8 @@
 
   const frame = dialog.querySelector("iframe");
   open.addEventListener("click", () => {
-    // 처음 열 때만 불러온다. 닫았다 다시 열어도 입력하던 내용이 남는다.
-    if (!frame.src) frame.src = `https://airtable.com/embed/${FORM}`;
+    // 열 때마다 새로 불러온다. 폼 설정 변경이 바로 보이고, 제출 뒤에도 다시 신청할 수 있다.
+    frame.src = `https://airtable.com/embed/${FORM}`;
     dialog.showModal();
   });
   dialog.querySelector("button").addEventListener("click", () => dialog.close());
