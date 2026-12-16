@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://korea-amusement-park.vercel.app/sitemap.xml
