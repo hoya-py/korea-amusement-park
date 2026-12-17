@@ -4,11 +4,6 @@
   const menu = document.querySelector(".top span");
   if (!menu) return;
 
-  const shop = document.createElement("a");
-  shop.href = "guide.html";
-  shop.textContent = "가이드북";
-  menu.append(shop);
-
   const open = document.createElement("button");
   open.type = "button";
   open.className = "apply-btn";
