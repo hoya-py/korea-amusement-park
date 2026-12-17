@@ -18,8 +18,7 @@
   else {
     const wolmi = document.getElementById("s6"); // 계획서의 월미도 항목
     if (wolmi) wolmi.after(card("월미도에 간다면, 이 한 권"));
-    const pager = main.querySelector(".pager"); // 이전·다음 글 메뉴 위에 둔다
-    if (pager) pager.before(card(title)); else main.append(card(title));
+    main.append(card(title));
   }
 
   if (sessionStorage.getItem("shop-bubble-closed")) return;
