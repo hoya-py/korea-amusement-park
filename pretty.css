@@ -47,3 +47,7 @@ body.has-shop-bubble{padding-bottom:180px}
 @keyframes shop-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
 @media(max-width:600px){.shop-bubble{right:10px;bottom:22px;width:222px}.shop-balloon{padding:10px;border-radius:22px}.shop-balloon a{gap:9px}.shop-balloon img{width:66px}.shop-balloon b{font-size:13.5px}.shop-balloon small{font-size:10.5px}.shop-balloon strong{font-size:16px}.shop-balloon em{font-size:12px;padding:3px 10px}body.has-shop-bubble{padding-bottom:150px}}
 @media(prefers-reduced-motion:reduce){.shop-bubble{animation:none}}
+/* 페이지 끝의 맨 위로 버튼 */
+html{scroll-behavior:smooth}
+.to-top{text-align:center;margin:0 0 28px}.to-top .btn{margin:0;box-shadow:0 4px 0 #d9a520}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
